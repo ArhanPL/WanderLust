@@ -1,6 +1,6 @@
 const User = require('../models/user')
 
-module,exports.renderSignUp = (req, res) => {
+module.exports.renderSignUp = (req, res) => {
     res.render('users/signup.ejs')
 }
 
